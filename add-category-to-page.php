@@ -1,10 +1,10 @@
 <?php /**
  * Plugin Name: Add Categories to Pages.
- * Plugin URI: https://spicewp.com
+ * Plugin URI: https://thewphosting.com/add-categories-tags-pages-wordpress/
  * Description: Easily add Categories and Tags to Pages. Simply Activate and visit the Page Edit SCreen.
- * Version: 1.1
+ * Version: 1.2
  * Author: a.ankit
- * Author URI: https://spicewp.com
+ * Author URI: https://thewphosting.com
  * License:  GPL2
  */
  
